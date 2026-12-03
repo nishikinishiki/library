@@ -7,10 +7,11 @@
 
         // new表示のID
         newItems: {
-            ebook: ["roadrating", "ownersvoice20s-30s", "ownersvoice40s-50s"]
+            ebook: ["roadrating", "rent2026", "ownersvoice20s-30s", "ownersvoice40s-50s"]
         },
         books: [
             "roadrating",
+            "rent2026",
             "ownersvoice20s-30s",
             "ownersvoice40s-50s",
             "land2026",
