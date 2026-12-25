@@ -4,7 +4,7 @@ window.bookMarkdown = `
 title: 2026年最新版！家賃UP事例大全
 cover: img/cover.webp
 published: 2026-11-30
-description: 不動産投資による節税効果を、年収との関係も含めてわかりやすく解説。
+description: 「家賃が上がるマンション」の条件は？都心6区の実例から見えた4つの勝ちパターンとインフレ対策を解説！
 themes: 不動産投資, 初心者, 節税
 ---
 # 2026年、都心部の家賃は上昇中
