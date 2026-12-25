@@ -3,7 +3,7 @@ window.bookMarkdown = `
 ---
 title: 「ワニの口」現象の都心マンション相場から未来を読む！〜住宅需要と賃貸需要から導き出す、都心マンション投資大相場の時代〜
 cover: img/cover.webp
-published: 2027-1-5
+published: 2027-01-05
 description: 売り出しと成約のズレを徹底解剖！実はアツい都心賃貸需要と、金利上昇に負けない物件選びのコツ。
 themes: 不動産投資, 初心者, 節税
 ---
